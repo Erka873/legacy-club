@@ -1,0 +1,13 @@
+# Подключение к PostgreSQL (к тому же серверу, который открыт в pgAdmin 4)
+PGHOST=localhost
+PGPORT=5432
+PGUSER=postgres
+PGPASSWORD=впишите_сюда_пароль_postgres
+PGDATABASE=legacy_club
+
+# Пароль страницы /admin.html
+ADMIN_TOKEN=admin123
+
+# Необязательно: ключ Anthropic API (console.anthropic.com) включает настоящего ИИ в чате.
+# Пока пусто — чат отвечает по таблице faq. Никому не показывайте этот файл!
+ANTHROPIC_API_KEY=

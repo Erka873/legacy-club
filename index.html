@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legacy Club — игровой клуб</title>
+<meta name="description" content="Игровой клуб: мощные ПК, PlayStation 5, приватные комнаты и бар. Работаем 24/7.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="orb o1"></div><div class="orb o2"></div><div id="glow"></div>
+
+<nav>
+  <div class="wrap nv">
+    <a href="#top" class="logo">Legacy<b>Club</b></a>
+    <div class="links">
+      <a href="#about">О клубе</a><a href="#tariffs">Тарифы</a><a href="#games">Игры</a>
+      <a href="#promos">Акции</a><a href="#contacts">Контакты</a>
+    </div>
+    <a href="#book" class="btn">Забронировать</a>
+    <button id="burger" aria-label="Меню">☰</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hg">
+    <div class="in">
+      <span class="badge"><i></i>Открыто 24/7</span>
+      <h1>Игровой клуб, куда хочется возвращаться</h1>
+      <p class="lead">Быстрые ПК, PlayStation 5, приватные комнаты и бар. Выбери место и забронируй за минуту.</p>
+      <div class="cta"><a href="#book" class="btn">Забронировать место</a><a href="#tariffs" class="btn ghost">Смотреть тарифы</a></div>
+      <div class="stats">
+        <div><b><span data-n="30">0</span>+</b><span>компьютеров</span></div>
+        <div><b><span data-n="240">0</span></b><span>Гц мониторы</span></div>
+        <div><b><span data-n="50">0</span>+</b><span>игр</span></div>
+      </div>
+    </div>
+    <div class="map">
+      <div class="mh">Зал сейчас <span>свободно: <b id="free">0</b> из 24</span></div>
+      <div class="seats" id="seats"></div>
+      <div class="leg"><span><i class="d f"></i> свободно</span><span><i class="d"></i> занято</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="about"><div class="wrap">
+  <div class="sh rv"><h2>Всё для комфортной игры</h2><p>Мы продумали каждую мелочь, чтобы вы думали только об игре.</p></div>
+  <div class="grid">
+    <div class="card tilt rv"><div class="ic">🖥️</div><h3>Мощные ПК</h3><p>Мониторы 240 Гц, видеокарты RTX, механические клавиатуры и кресла для долгих сессий.</p></div>
+    <div class="card tilt rv"><div class="ic">🎮</div><h3>PlayStation 5</h3><p>Мягкие диваны, 4K-экран и игры для двоих и для большой компании.</p></div>
+    <div class="card tilt rv"><div class="ic">🔒</div><h3>Приватные комнаты</h3><p>VIP на 5 человек и DUO на двоих: закрытая дверь и свой звук.</p></div>
+    <div class="card tilt rv"><div class="ic">🌙</div><h3>Работаем 24/7</h3><p>Без выходных и перерывов. Ночные пакеты стоят дешевле.</p></div>
+    <div class="card tilt rv"><div class="ic">🍹</div><h3>Бар у вашего места</h3><p>Напитки и снеки приносим прямо к компьютеру — игра не прерывается.</p></div>
+    <div class="card tilt rv"><div class="ic">⭐</div><h3>Бонусы за визиты</h3><p>Часть оплаты возвращается бонусами, их можно тратить на игровое время.</p></div>
+  </div>
+</div></section>
+
+<section id="tariffs"><div class="wrap">
+  <div class="sh rv"><h2>Игровые зоны и тарифы</h2><p>Выберите зону — внутри железо, цены и пакеты.</p></div>
+  <div class="tabs" id="tabs"></div>
+  <div class="panel" id="panel">Загрузка…</div>
+</div></section>
+
+<section id="games"><div class="wrap">
+  <div class="sh rv"><h2>50+ игр на ПК и PS5</h2><p>Фиолетовые — ПК, розовые — PlayStation 5. Нет нужной игры? Установим её и компенсируем время.</p></div>
+</div>
+  <div class="mq"><div class="mt" id="row1"></div></div>
+  <div class="mq r"><div class="mt" id="row2"></div></div>
+</section>
+
+<section id="promos"><div class="wrap">
+  <div class="sh rv"><h2>Акции клуба</h2></div>
+  <div class="grid" id="promoGrid"></div>
+</div></section>
+
+<section id="book"><div class="wrap">
+  <div class="sh rv"><h2>Забронировать место</h2><p>Оставьте заявку — мы позвоним и подтвердим время.</p></div>
+  <form id="bf">
+    <label>Имя<input name="name" required minlength="2" maxlength="60" placeholder="Как вас зовут"></label>
+    <label>Телефон<input name="phone" type="tel" required placeholder="+7 700 000 00 00"></label>
+    <label>Зона<select name="zone" id="zoneSel" required></select></label>
+    <label>Сколько часов<input name="hours" type="number" min="1" max="12" value="3" required></label>
+    <label>Дата<input name="date" type="date" required></label>
+    <label>Время<input name="time" type="time" required></label>
+    <div class="full"><button class="btn" type="submit">Отправить заявку</button></div>
+    <div class="full" id="msg"></div>
+  </form>
+</div></section>
+
+<section id="contacts"><div class="wrap">
+  <div class="sh rv"><h2>Контакты</h2></div>
+  <div class="grid">
+    <div class="card tilt"><div class="ic">📍</div><h3>Адрес</h3><p>г. Алматы, ул. Примерная, 1</p></div>
+    <div class="card tilt"><div class="ic">📞</div><h3>Телефон</h3><p>+7 700 000 00 00</p></div>
+    <div class="card tilt"><div class="ic">✉️</div><h3>Почта</h3><p>hello@legacyclub.kz</p></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">© 2026 Legacy Club · <a href="admin.html">Заявки (для администратора)</a></div></footer>
+<button id="chatBtn" aria-label="Чат поддержки">💬</button>
+<div id="chat">
+  <div class="ch"><div><b>Помощник Legacy Club</b><span id="chatMode">онлайн</span></div><button id="chatX" aria-label="Закрыть">✕</button></div>
+  <div id="chatLog"></div>
+  <div id="chatQ"></div>
+  <form id="chatF"><input id="chatI" maxlength="500" placeholder="Напишите вопрос…" autocomplete="off"><button class="btn" type="submit">➤</button></form>
+</div>
+<script src="script.js"></script>
+<script src="chat.js"></script>
+</body>
+</html>

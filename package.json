@@ -1,0 +1,12 @@
+{
+  "name": "legacy-club",
+  "version": "2.0.0",
+  "description": "Сайт игрового клуба: Node.js + Express + PostgreSQL (pgAdmin 4)",
+  "main": "server.js",
+  "scripts": { "start": "node --env-file-if-exists=.env server.js" },
+  "engines": { "node": ">=22.9" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.0"
+  }
+}
